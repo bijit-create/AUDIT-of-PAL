@@ -43,11 +43,16 @@ Or from a local checkout:
 
 or just ask: *"audit this question bank"* with the file in the conversation.
 
-## ChatGPT version
+## ChatGPT / OpenAI versions
 
-A Custom GPT package (the ChatGPT equivalent of this plugin) lives in
-[custom-gpt/](custom-gpt/) — see its `SETUP.md`. Same audit, with the
-deterministic scorer ported to Python for Code Interpreter.
+Two ways to use the same audit on the OpenAI side:
+
+- [openai-plugin/](openai-plugin/) — the audit in **OpenAI's plugin format**
+  (July 2026, `.codex-plugin/plugin.json` + skill), installable in ChatGPT
+  and Codex via a plugin marketplace. Closest equivalent to this plugin.
+- [custom-gpt/](custom-gpt/) — a **Custom GPT** package (instructions +
+  knowledge files + Code Interpreter); see its `SETUP.md`. Simpler to share
+  with non-developers via a GPT link.
 
 ## Important data caveat
 

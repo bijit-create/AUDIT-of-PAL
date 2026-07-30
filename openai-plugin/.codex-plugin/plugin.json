@@ -1,0 +1,10 @@
+{
+  "name": "clms-question-audit",
+  "version": "1.0.0",
+  "description": "Agentic QA audit for CLMS question banks: deterministic rubric scoring plus an SME review of MCQs against Learning Outcomes. Accepts flat CSV/TSV exports.",
+  "author": "ConveGenius",
+  "repository": "https://github.com/bijit-create/AUDIT-of-PAL",
+  "license": "UNLICENSED",
+  "keywords": ["education", "qa", "assessment", "mcq", "audit"],
+  "skills": "./skills/"
+}
