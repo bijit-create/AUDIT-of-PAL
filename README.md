@@ -43,6 +43,12 @@ Or from a local checkout:
 
 or just ask: *"audit this question bank"* with the file in the conversation.
 
+## ChatGPT version
+
+A Custom GPT package (the ChatGPT equivalent of this plugin) lives in
+[custom-gpt/](custom-gpt/) — see its `SETUP.md`. Same audit, with the
+deterministic scorer ported to Python for Code Interpreter.
+
 ## Important data caveat
 
 If the `Answer` column is empty or the literal string `undefined`, the
