@@ -1,0 +1,8 @@
+{
+  "name": "clms-question-audit",
+  "version": "1.0.0",
+  "description": "Agentic QA audit for CLMS question banks: heuristic rubric scoring + Claude SME review of MCQs against Learning Outcomes. Accepts flat CSV/TSV exports.",
+  "author": {
+    "name": "ConveGenius"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "clms-tools",
+  "owner": {
+    "name": "ConveGenius"
+  },
+  "plugins": [
+    {
+      "name": "clms-question-audit",
+      "source": "./",
+      "description": "Agentic QA audit for CLMS question banks (rubric scoring + Claude SME review)."
+    }
+  ]
+}
